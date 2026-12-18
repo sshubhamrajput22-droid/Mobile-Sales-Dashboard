@@ -304,6 +304,24 @@ Mobile-Sales-Dashboard/
 **DAX Measures:** 6  
 
 ---
+## 📸 Dashboard Preview
+
+### 1. Main Dashboard
+![Main Dashboard](Dashboard.jpg)
+
+### 2. Dashboard Preview
+![Dashboard Preview](Dashboard%20Preview.jpg)
+
+### 3. MTD Report
+![MTD Report](MTD%20Report.jpg)
+
+### 4. Same Period Last Year Report
+![Same Period Last Year](Same%20Period%20Last%20Year%20report.jpg)
+
+---
+
+## Author
+Shubham Rajput
 
 
 
