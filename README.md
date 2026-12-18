@@ -252,9 +252,13 @@ These calculations support column-level data profiling and statistical inspectio
 ---
 
 ## 🛠️ Tools & Technologies
+## Tools & Technologies
 
-- **Microsoft Power BI** – Dashboard development and visualization.
-- **DAX (Data Analysis Expressions)** – Calculated measures and time-intelligence analysis.
+- **Power BI Desktop:** Dashboard development and visualization
+- **DAX:** Measures, KPIs and time intelligence calculations
+- **Microsoft Excel:** Dataset storage and initial data inspection
+- **Power Query:** Data cleaning and transformation (if used)
+- **Data Modelling:** Calendar table and date relationships
 
 ---
 
@@ -274,13 +278,26 @@ These calculations support column-level data profiling and statistical inspectio
 
 ## 📁 Repository Structure
 
-```text
 Mobile-Sales-Dashboard/
 │
 ├── README.md
 │
-└── MS_Dashboard -.pbix
-```
+├── MS_Dashboard -.pbix
+│
+├── Mobile Sales Data.xlsx
+│
+├── Dashboard.jpg
+├── Dashboard Preview.jpg
+├── MTD Report.jpg
+├── Same Period Last Year report.jpg
+│
+├── Average.png
+├── Quanity.png
+├── Transactions.png
+├── Filter.png
+│
+├── Background.jpg
+└── Max Icon.png
 
 ---
 
